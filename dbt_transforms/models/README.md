@@ -7,6 +7,7 @@ Mọi model active dùng đúng folder/schema/prefix `bronze`, `silver`, `gold`.
 ```mermaid
 ---
 config:
+  look: classic
   htmlLabels: false
   flowchart:
     htmlLabels: false
